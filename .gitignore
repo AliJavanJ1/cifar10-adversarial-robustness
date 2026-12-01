@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets and model checkpoints (host weights via GitHub Releases)
+/data/
+/checkpoints/
+/models/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Logs and OS files
+outputs/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+numpy>=1.26
+pillow>=10.0
+torch>=2.1
+torchvision>=0.16
+# Optional (only needed for ARD teacher-student distillation):
+# robustbench @ git+https://github.com/RobustBench/robustbench.git
